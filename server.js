@@ -9,7 +9,7 @@ app.use(cors());
 
 // 1. Insert your OpenAI API Key
 const client = new OpenAI({
-  apiKey: "YOUR_API_KEY_HERE",
+  apiKey: process.env.OPENAI_API_KEY,
 });
 
 // 2. Chatbot logic
